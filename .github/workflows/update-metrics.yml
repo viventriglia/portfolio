@@ -4,10 +4,10 @@ on:
   push:
     branches:
       - main
-  schedule:
-    # Every day at 01:19 in Italy (following DST)
-    - cron: "19 1 * * *"
-      timezone: "Europe/Rome"
+  # schedule:
+  #   # Every day at 01:19 in Italy (following DST)
+  #   - cron: "19 1 * * *"
+  #     timezone: "Europe/Rome"
   workflow_dispatch:
 
 concurrency:
